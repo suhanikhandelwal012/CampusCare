@@ -1,6 +1,6 @@
 # Student Supervision and Well-being Support System
 
-A college DBMS mini-project built with **Core PHP (PDO)**, **MySQL 8 / MariaDB (InnoDB, utf8mb4)**, **Bootstrap 5**, and **Chart.js**.
+A DBMS mini-project built with **Core PHP (PDO)**, **MySQL 8 / MariaDB (InnoDB, utf8mb4)**, **Bootstrap 5**, and **Chart.js**.
 
 For complete setup instructions, demo login credentials, ER diagram, normalization walkthrough, viva Q&A, and test results, see **[docs/README.md](docs/README.md)**.
 
