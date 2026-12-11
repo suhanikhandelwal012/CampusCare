@@ -1,0 +1,19 @@
+
+# Private configuration and credentials
+/config/db.php
+/config/demo_accounts.php
+
+# Environment secrets
+.env
+.env.*
+
+# Logs and temporary files
+*.log
+
+# Temporary folders
+/cache/
+/tmp/
+
+# Windows system files
+Thumbs.db
+desktop.ini
